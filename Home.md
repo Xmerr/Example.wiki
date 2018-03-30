@@ -49,3 +49,5 @@ Replace the contents of **_~/Views/Shared/Layout.cshtml_** with:
 there are many other files we could remove to minimize the project, but we won't be worrying about those as they are not going to affect us at all.
 
 From this point, the project should run and display a blank page.
+
+My copy of the project (at this point in time) can be found on commit [9f105fac95dce76c4accdb94efb91300e9d03632](https://github.com/Xmerr/Example/commit/9f105fac95dce76c4accdb94efb91300e9d03632)
