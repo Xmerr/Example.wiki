@@ -123,3 +123,5 @@ ReactDOM.render(
 ```
 
 Run webpack again (`webpack` on powershell/cmd/bash) and refresh/run the page. You now should see the messages.
+
+My copy of the project (at this point in time) can be found on commit [9f105fac95dce76c4accdb94efb91300e9d03632](https://github.com/Xmerr/Example/commit/9f105fac95dce76c4accdb94efb91300e9d03632)
